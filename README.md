@@ -31,7 +31,7 @@ This scanner only reads data. To go from signal → trade, compose the two Usena
 
 | Piece | Package | What it gives your agent |
 |-------|---------|--------------------------|
-| **Data** | [`@usenami/funding-mcp`](https://github.com/namixai/funding-mcp) | funding, liquidity, OI, volume, oracle, **HIP-3 RWA** — 11 tools, free screener + x402 |
+| **Data** | [`@usenami/funding-mcp`](https://github.com/namixai/funding-mcp) | funding, liquidity, OI, volume, oracle, **HIP-3 RWA**, decision-ready arb **signal** — 12 tools, free screener + x402 |
 | **Execution** | [`@usenami/signer-mcp`](https://github.com/namixai/signer-mcp) | sign CEX/DEX orders **keyless** — keys never enter the agent's context |
 
 ```
@@ -40,5 +40,9 @@ signer-mcp   →  sign & execute it     (keys stay in an attested enclave)
 ```
 
 Both install with `npx -y @usenami/<pkg>` and work in Claude Desktop, Cursor, ElizaOS, and any MCP client.
+
+## Support
+
+Report issues / request data: [support@usenami.io](mailto:support@usenami.io) · Telegram [@USnami](https://t.me/USnami).
 
 MIT · built by [Usenami](https://usenami.io)
